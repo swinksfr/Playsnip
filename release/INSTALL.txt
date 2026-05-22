@@ -1,0 +1,22 @@
+PlaySnip — Install from ZIP
+===========================
+
+1. Unzip PlaySnip.zip so you have a folder named "PlaySnip".
+2. Open Google Chrome.
+3. Go to: chrome://extensions
+4. Turn ON "Developer mode" (top right).
+5. Click "Load unpacked".
+6. Select the PlaySnip folder.
+7. Done.
+
+How to use
+----------
+• Highlight an app name on any webpage (e.g. Google Keep).
+• Right-click → "PlaySnip: Copy Play Store link".
+• Paste — you get the US Google Play Store URL.
+
+Note: Chrome may show a warning because this build is not from the Chrome Web Store. Only install if you trust the person who sent you this file.
+
+Updates
+-------
+Replace the folder with a newer ZIP and click "Reload" on chrome://extensions.
