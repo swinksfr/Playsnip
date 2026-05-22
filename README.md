@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PlaySnip
 
 **Snip an app name. Paste its Play Store link.**
@@ -20,3 +21,7 @@ Edit files in this folder, then reload at `chrome://extensions`.
 ## US Play Store
 
 Lookups and copied links always use `hl=en` and `gl=us`.
+=======
+# Playsnip
+Extension for Google Play Store Link snipper
+>>>>>>> 123b023d495d2581553b1eed1cff9421b48104ae
